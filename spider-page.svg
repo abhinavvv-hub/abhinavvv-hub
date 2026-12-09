@@ -1,0 +1,274 @@
+<svg width="1000" height="840" viewBox="0 0 1000 840" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Night Sky & Festive Gradients -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16243b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="spideyRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+
+    <linearGradient id="spideyBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+
+    <linearGradient id="accentGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+
+    <clipPath id="pageClip">
+      <rect width="1000" height="840" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pageClip)">
+    <!-- Background Sky -->
+    <rect width="1000" height="840" fill="url(#skyGrad)"/>
+    <circle cx="830" cy="115" r="140" fill="url(#moonGlow)"/>
+    <circle cx="830" cy="115" r="34" fill="#fef9c3" opacity="0.9"/>
+
+    <!-- Subtle Snow-Capped Rooftop Silhouette at Bottom -->
+    <path d="M0 770 L180 735 L360 765 L560 725 L770 760 L1000 730 L1000 840 L0 840 Z" fill="#09111e"/>
+    <path d="M0 770 L180 735 L360 765 L560 725 L770 760 L1000 730 L1000 739 L770 769 L560 734 L360 774 L180 744 L0 779 Z" fill="#e2e8f0" opacity="0.75"/>
+
+    <!-- Warm Lit Rooftop Windows -->
+    <rect x="110" y="762" width="22" height="18" rx="3" fill="#fde047" opacity="0.75"/>
+    <rect x="142" y="758" width="22" height="18" rx="3" fill="#fde047" opacity="0.5"/>
+    <rect x="620" y="756" width="24" height="18" rx="3" fill="#fde047" opacity="0.7"/>
+    <rect x="654" y="760" width="24" height="18" rx="3" fill="#fde047" opacity="0.45"/>
+
+    <!-- Top Navigation / Status Strip -->
+    <rect x="36" y="26" width="928" height="44" rx="12" fill="#0f172a" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
+    <circle cx="58" cy="48" r="5" fill="#ef4444"/>
+    <text x="72" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="0.5">ABHINAV KUMAR</text>
+    <text x="195" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#94a3b8">/ abhinavvv-hub</text>
+
+    <!-- Festive Pill Badge -->
+    <rect x="635" y="35" width="142" height="26" rx="13" fill="#dc2626" fill-opacity="0.22" stroke="#f87171" stroke-width="1"/>
+    <text x="706" y="52" text-anchor="middle" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#fca5a5" letter-spacing="0.6">15 DAYS TO XMAS</text>
+
+    <text x="946" y="52" text-anchor="end" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" fill="#94a3b8">09 Dec 2026 • 10:43 IST</text>
+
+    <!-- Hero Section -->
+    <text x="36" y="118" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">Building Resilient Systems &amp; Quant Models</text>
+    <text x="36" y="148" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" fill="#cbd5e1">BTech @ BIT Mesra  •  BSc @ IIT Guwahati  •  C++, Python, Java, JS, SQL, LaTeX</text>
+    <text x="36" y="172" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" fill="#94a3b8">Competitive Programming  |  Quantitative Finance  |  abhinav.kr.1024@gmail.com</text>
+
+    <!-- ================= 4 STAT CARDS ROW ================= -->
+    <!-- Card 1: Uptime -->
+    <rect x="36" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <text x="54" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">SYSTEM UPTIME</text>
+    <text x="54" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">21y 0m 22d</text>
+    <text x="54" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#38bdf8">Active &amp; shipping</text>
+
+    <!-- Card 2: Public Repos -->
+    <rect x="273" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <text x="291" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
+    <text x="291" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">22</text>
+    <text x="291" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#4ade80">Systems, ML &amp; research</text>
+
+    <!-- Card 3: Followers -->
+    <rect x="510" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <text x="528" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">GITHUB FOLLOWERS</text>
+    <text x="528" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">3</text>
+    <text x="528" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#facc15">Community network</text>
+
+    <!-- Card 4: Holiday Mode -->
+    <rect x="747" y="200" width="217" height="96" rx="14" fill="url(#cardGrad)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="765" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#fca5a5" letter-spacing="0.6">HOLIDAY MODE</text>
+    <text x="765" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">SANTA SPIDEY</text>
+    <text x="765" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#fca5a5">Swinging on patrol</text>
+
+    <!-- ================= PROJECTS SHOWCASE SECTION ================= -->
+    <text x="36" y="336" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Featured Work &amp; Research</text>
+
+    <!-- Project 1: FinMod -->
+    <rect x="36" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <circle cx="58" cy="380" r="5" fill="#38bdf8"/>
+    <text x="72" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">FinMod</text>
+    <text x="54" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Limit Order Book &amp; market</text>
+    <text x="54" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">microstructure simulation engine.</text>
+    <text x="54" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#38bdf8">QUANT FINANCE • LOW LATENCY</text>
+
+    <!-- Project 2: Route Resilience -->
+    <rect x="351" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <circle cx="373" cy="380" r="5" fill="#4ade80"/>
+    <text x="387" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Route Resilience</text>
+    <text x="369" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Satellite imagery &amp; graph</text>
+    <text x="369" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">criticality analysis for networks.</text>
+    <text x="369" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#4ade80">GEO-SPATIAL • GRAPH ALGOS</text>
+
+    <!-- Project 3: Marine Unified Platform -->
+    <rect x="666" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <circle cx="688" cy="380" r="5" fill="#c084fc"/>
+    <text x="702" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Marine Unified Platform</text>
+    <text x="684" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Unified data lakehouse architecture</text>
+    <text x="684" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">for multi-source maritime telemetry.</text>
+    <text x="684" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#c084fc">DATA LAKEHOUSE • SYSTEMS</text>
+
+    <!-- Project Row 2: Research & Termfolio -->
+    <rect x="36" y="488" width="455" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <circle cx="58" cy="514" r="5" fill="#f59e0b"/>
+    <text x="72" y="519" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Research — Hermite Wavelet BVP Solver</text>
+    <text x="54" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Numerical methods &amp; wavelet approximation for boundary value problems.</text>
+    <text x="54" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f59e0b">APPLIED MATH • RESEARCH</text>
+
+    <rect x="509" y="488" width="455" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <circle cx="531" cy="514" r="5" fill="#f87171"/>
+    <text x="545" y="519" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Termfolio &amp; Competitive Profiles</text>
+    <text x="527" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">LeetCode (Abhinav1724_) • Codeforces (Abhinav___1024) • CodeChef</text>
+    <text x="527" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f87171">COMPETITIVE PROGRAMMING • OPEN SOURCE</text>
+
+    <!-- ================= SKILL ALLOCATION BARS ================= -->
+    <rect x="36" y="602" width="928" height="114" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+    <text x="56" y="628" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Current Focus Allocation</text>
+
+    <!-- Bar 1: Quant Finance (90%) -->
+    <text x="56" y="656" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Quant Finance (90%)</text>
+    <rect x="205" y="646" width="245" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="205" y="646" width="220" height="9" rx="4.5" fill="#38bdf8"/>
+
+    <!-- Bar 2: Competitive Programming (85%) -->
+    <text x="490" y="656" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Comp. Programming (85%)</text>
+    <rect x="665" y="646" width="275" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="665" y="646" width="234" height="9" rx="4.5" fill="#c084fc"/>
+
+    <!-- Bar 3: Software Engineering (75%) -->
+    <text x="56" y="688" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Software Eng. (75%)</text>
+    <rect x="205" y="678" width="245" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="205" y="678" width="184" height="9" rx="4.5" fill="#4ade80"/>
+
+    <!-- Bar 4: Machine Learning (70%) -->
+    <text x="490" y="688" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Machine Learning (70%)</text>
+    <rect x="665" y="678" width="275" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="665" y="678" width="192" height="9" rx="4.5" fill="#f59e0b"/>
+
+    <!-- ================= PERIODIC SWINGING CHRISTMAS SPIDER-MAN ================= -->
+    <!-- Swings across from left to right periodically every 10s (pauses offscreen in between) -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="-260,0; -260,0; 340,-35; 860,10; 1260,40; 1260,0"
+        keyTimes="0; 0.35; 0.52; 0.68; 0.82; 1"
+        dur="11s"
+        repeatCount="indefinite" />
+
+      <!-- Web Line anchored high above -->
+      <line x1="120" y1="-120" x2="120" y2="95" stroke="#f8fafc" stroke-width="2" stroke-dasharray="4,2" opacity="0.85"/>
+
+      <!-- Detailed Illustrated Christmas Spider-Man (Hanging & Swinging) -->
+      <g transform="translate(120, 95)">
+        <!-- Gift Sack slung over shoulder -->
+        <path d="M12 22 C36 16, 52 38, 44 62 C36 78, 10 74, 6 52 C4 38, 6 26, 12 22 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+        <path d="M8 24 L18 20 L15 30 Z" fill="#facc15"/>
+        <ellipse cx="13" cy="24" rx="7" ry="3" fill="#fef08a"/>
+
+        <!-- Back / Extended Leg -->
+        <path d="M-8 14 L-32 -8 L-52 -2" stroke="url(#spideyBlue)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-32 -8 L-52 -2" stroke="url(#spideyRed)" stroke-width="11" stroke-linecap="round"/>
+
+        <!-- Front Bent Leg -->
+        <path d="M10 16 L28 4 L34 26" stroke="url(#spideyBlue)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M28 4 L34 26" stroke="url(#spideyRed)" stroke-width="11" stroke-linecap="round"/>
+
+        <!-- Torso (Red & Blue Comic Suit) -->
+        <path d="M-14 14 C-16 32, -12 52, 0 56 C12 52, 16 32, 14 14 Z" fill="url(#spideyRed)" stroke="#450a0a" stroke-width="1.5"/>
+        <path d="M-14 20 C-17 34, -13 48, -6 53 L-4 20 Z" fill="url(#spideyBlue)"/>
+        <path d="M14 20 C17 34, 13 48, 6 53 L4 20 Z" fill="url(#spideyBlue)"/>
+
+        <!-- Chest Spider Emblem -->
+        <ellipse cx="0" cy="35" rx="4.5" ry="6.5" fill="#090d16"/>
+        <path d="M-4 32 L-11 27 M-4 35 L-12 35 M-4 38 L-10 44 M4 32 L11 27 M4 35 L12 35 M4 38 L10 44" stroke="#090d16" stroke-width="1.6" stroke-linecap="round"/>
+
+        <!-- Right Arm holding web -->
+        <path d="M-12 20 L-24 2 L-8 -12" stroke="url(#spideyRed)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Head -->
+        <ellipse cx="0" cy="4" rx="13" ry="15" fill="url(#spideyRed)" stroke="#450a0a" stroke-width="1.5"/>
+        <!-- Subtle Webbing Lines on Mask -->
+        <path d="M0 -11 L0 19 M-13 4 L13 4 M-9 -6 L9 14 M9 -6 L-9 14" stroke="#7f1d1d" stroke-width="0.9" opacity="0.65"/>
+
+        <!-- Iconic White Spider-Man Eyes -->
+        <path d="M-10 1 C-5 -2, -2 2, -2 7 C-6 8, -10 5, -10 1 Z" fill="#ffffff" stroke="#090d16" stroke-width="1.4"/>
+        <path d="M10 1 C5 -2, 2 2, 2 7 C6 8, 10 5, 10 1 Z" fill="#ffffff" stroke="#090d16" stroke-width="1.4"/>
+
+        <!-- Santa Hat -->
+        <path d="M-13 -4 C-10 -22, 12 -24, 15 -5 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/>
+        <path d="M12 -14 C24 -18, 30 -8, 25 2" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+        <!-- Fluffy White Hat Trim -->
+        <rect x="-15" y="-7" width="30" height="6.5" rx="3.2" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
+        <!-- Pom-Pom -->
+        <circle cx="25" cy="3" r="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
+      </g>
+    </g>
+
+    <!-- Falling Snow Across the Entire Page -->
+    <g>
+      <circle cx="836" cy="-12" r="1.4" fill="#f8fafc" opacity="0.74"><animate attributeName="cy" from="-12" to="860" dur="13.8s" begin="-10.2s" repeatCount="indefinite" /><animate attributeName="cx" values="836;854;822;836" dur="10.4s" begin="-10.2s" repeatCount="indefinite" /></circle>
+      <circle cx="552" cy="-12" r="1.6" fill="#f8fafc" opacity="0.7"><animate attributeName="cy" from="-12" to="860" dur="11.1s" begin="-0.6s" repeatCount="indefinite" /><animate attributeName="cx" values="552;570;538;552" dur="8.3s" begin="-0.6s" repeatCount="indefinite" /></circle>
+      <circle cx="753" cy="-12" r="2.1" fill="#f8fafc" opacity="0.71"><animate attributeName="cy" from="-12" to="860" dur="13.4s" begin="-13.6s" repeatCount="indefinite" /><animate attributeName="cx" values="753;771;739;753" dur="10.1s" begin="-13.6s" repeatCount="indefinite" /></circle>
+      <circle cx="163" cy="-12" r="2.8" fill="#f8fafc" opacity="0.56"><animate attributeName="cy" from="-12" to="860" dur="7.8s" begin="-12.7s" repeatCount="indefinite" /><animate attributeName="cx" values="163;181;149;163" dur="5.8s" begin="-12.7s" repeatCount="indefinite" /></circle>
+      <circle cx="772" cy="-12" r="2.3" fill="#f8fafc" opacity="0.8"><animate attributeName="cy" from="-12" to="860" dur="14.4s" begin="-5.8s" repeatCount="indefinite" /><animate attributeName="cx" values="772;790;758;772" dur="10.8s" begin="-5.8s" repeatCount="indefinite" /></circle>
+      <circle cx="110" cy="-12" r="1.5" fill="#f8fafc" opacity="0.35"><animate attributeName="cy" from="-12" to="860" dur="7.7s" begin="-3.5s" repeatCount="indefinite" /><animate attributeName="cx" values="110;128;96;110" dur="5.8s" begin="-3.5s" repeatCount="indefinite" /></circle>
+      <circle cx="390" cy="-12" r="2.6" fill="#f8fafc" opacity="0.81"><animate attributeName="cy" from="-12" to="860" dur="14.7s" begin="-14.9s" repeatCount="indefinite" /><animate attributeName="cx" values="390;408;376;390" dur="11.0s" begin="-14.9s" repeatCount="indefinite" /></circle>
+      <circle cx="206" cy="-12" r="1.6" fill="#f8fafc" opacity="0.78"><animate attributeName="cy" from="-12" to="860" dur="14.3s" begin="-10.7s" repeatCount="indefinite" /><animate attributeName="cx" values="206;224;192;206" dur="10.7s" begin="-10.7s" repeatCount="indefinite" /></circle>
+      <circle cx="113" cy="-12" r="1.8" fill="#f8fafc" opacity="0.8"><animate attributeName="cy" from="-12" to="860" dur="11.7s" begin="-8.1s" repeatCount="indefinite" /><animate attributeName="cx" values="113;131;99;113" dur="8.8s" begin="-8.1s" repeatCount="indefinite" /></circle>
+      <circle cx="44" cy="-12" r="2.7" fill="#f8fafc" opacity="0.75"><animate attributeName="cy" from="-12" to="860" dur="10.3s" begin="-14.7s" repeatCount="indefinite" /><animate attributeName="cx" values="44;62;30;44" dur="7.7s" begin="-14.7s" repeatCount="indefinite" /></circle>
+      <circle cx="952" cy="-12" r="3.0" fill="#f8fafc" opacity="0.82"><animate attributeName="cy" from="-12" to="860" dur="13.0s" begin="-2.6s" repeatCount="indefinite" /><animate attributeName="cx" values="952;970;938;952" dur="9.8s" begin="-2.6s" repeatCount="indefinite" /></circle>
+      <circle cx="372" cy="-12" r="2.2" fill="#f8fafc" opacity="0.74"><animate attributeName="cy" from="-12" to="860" dur="11.9s" begin="-6.8s" repeatCount="indefinite" /><animate attributeName="cx" values="372;390;358;372" dur="8.9s" begin="-6.8s" repeatCount="indefinite" /></circle>
+      <circle cx="456" cy="-12" r="1.5" fill="#f8fafc" opacity="0.78"><animate attributeName="cy" from="-12" to="860" dur="7.5s" begin="-2.7s" repeatCount="indefinite" /><animate attributeName="cx" values="456;474;442;456" dur="5.6s" begin="-2.7s" repeatCount="indefinite" /></circle>
+      <circle cx="764" cy="-12" r="2.5" fill="#f8fafc" opacity="0.69"><animate attributeName="cy" from="-12" to="860" dur="8.5s" begin="-11.8s" repeatCount="indefinite" /><animate attributeName="cx" values="764;782;750;764" dur="6.4s" begin="-11.8s" repeatCount="indefinite" /></circle>
+      <circle cx="211" cy="-12" r="2.5" fill="#f8fafc" opacity="0.77"><animate attributeName="cy" from="-12" to="860" dur="13.4s" begin="-10.0s" repeatCount="indefinite" /><animate attributeName="cx" values="211;229;197;211" dur="10.1s" begin="-10.0s" repeatCount="indefinite" /></circle>
+      <circle cx="495" cy="-12" r="2.3" fill="#f8fafc" opacity="0.44"><animate attributeName="cy" from="-12" to="860" dur="13.8s" begin="-9.6s" repeatCount="indefinite" /><animate attributeName="cx" values="495;513;481;495" dur="10.4s" begin="-9.6s" repeatCount="indefinite" /></circle>
+      <circle cx="867" cy="-12" r="1.5" fill="#f8fafc" opacity="0.63"><animate attributeName="cy" from="-12" to="860" dur="7.6s" begin="-2.4s" repeatCount="indefinite" /><animate attributeName="cx" values="867;885;853;867" dur="5.7s" begin="-2.4s" repeatCount="indefinite" /></circle>
+      <circle cx="148" cy="-12" r="2.4" fill="#f8fafc" opacity="0.55"><animate attributeName="cy" from="-12" to="860" dur="13.4s" begin="-10.1s" repeatCount="indefinite" /><animate attributeName="cx" values="148;166;134;148" dur="10.1s" begin="-10.1s" repeatCount="indefinite" /></circle>
+      <circle cx="99" cy="-12" r="2.4" fill="#f8fafc" opacity="0.6"><animate attributeName="cy" from="-12" to="860" dur="10.9s" begin="-9.6s" repeatCount="indefinite" /><animate attributeName="cx" values="99;117;85;99" dur="8.2s" begin="-9.6s" repeatCount="indefinite" /></circle>
+      <circle cx="195" cy="-12" r="1.6" fill="#f8fafc" opacity="0.66"><animate attributeName="cy" from="-12" to="860" dur="9.0s" begin="-6.7s" repeatCount="indefinite" /><animate attributeName="cx" values="195;213;181;195" dur="6.8s" begin="-6.7s" repeatCount="indefinite" /></circle>
+      <circle cx="693" cy="-12" r="3.0" fill="#f8fafc" opacity="0.3"><animate attributeName="cy" from="-12" to="860" dur="14.6s" begin="-5.2s" repeatCount="indefinite" /><animate attributeName="cx" values="693;711;679;693" dur="10.9s" begin="-5.2s" repeatCount="indefinite" /></circle>
+      <circle cx="336" cy="-12" r="2.1" fill="#f8fafc" opacity="0.36"><animate attributeName="cy" from="-12" to="860" dur="8.2s" begin="-6.6s" repeatCount="indefinite" /><animate attributeName="cx" values="336;354;322;336" dur="6.1s" begin="-6.6s" repeatCount="indefinite" /></circle>
+      <circle cx="368" cy="-12" r="1.9" fill="#f8fafc" opacity="0.7"><animate attributeName="cy" from="-12" to="860" dur="10.8s" begin="-0.4s" repeatCount="indefinite" /><animate attributeName="cx" values="368;386;354;368" dur="8.1s" begin="-0.4s" repeatCount="indefinite" /></circle>
+      <circle cx="48" cy="-12" r="2.4" fill="#f8fafc" opacity="0.42"><animate attributeName="cy" from="-12" to="860" dur="8.1s" begin="-8.2s" repeatCount="indefinite" /><animate attributeName="cx" values="48;66;34;48" dur="6.1s" begin="-8.2s" repeatCount="indefinite" /></circle>
+      <circle cx="167" cy="-12" r="2.7" fill="#f8fafc" opacity="0.62"><animate attributeName="cy" from="-12" to="860" dur="13.5s" begin="-14.1s" repeatCount="indefinite" /><animate attributeName="cx" values="167;185;153;167" dur="10.1s" begin="-14.1s" repeatCount="indefinite" /></circle>
+      <circle cx="25" cy="-12" r="2.5" fill="#f8fafc" opacity="0.36"><animate attributeName="cy" from="-12" to="860" dur="9.7s" begin="-7.7s" repeatCount="indefinite" /><animate attributeName="cx" values="25;43;11;25" dur="7.3s" begin="-7.7s" repeatCount="indefinite" /></circle>
+      <circle cx="424" cy="-12" r="3.0" fill="#f8fafc" opacity="0.65"><animate attributeName="cy" from="-12" to="860" dur="7.5s" begin="-5.3s" repeatCount="indefinite" /><animate attributeName="cx" values="424;442;410;424" dur="5.6s" begin="-5.3s" repeatCount="indefinite" /></circle>
+      <circle cx="793" cy="-12" r="1.9" fill="#f8fafc" opacity="0.45"><animate attributeName="cy" from="-12" to="860" dur="9.7s" begin="-8.0s" repeatCount="indefinite" /><animate attributeName="cx" values="793;811;779;793" dur="7.3s" begin="-8.0s" repeatCount="indefinite" /></circle>
+      <circle cx="644" cy="-12" r="2.2" fill="#f8fafc" opacity="0.52"><animate attributeName="cy" from="-12" to="860" dur="12.2s" begin="-3.8s" repeatCount="indefinite" /><animate attributeName="cx" values="644;662;630;644" dur="9.1s" begin="-3.8s" repeatCount="indefinite" /></circle>
+      <circle cx="302" cy="-12" r="3.0" fill="#f8fafc" opacity="0.49"><animate attributeName="cy" from="-12" to="860" dur="13.6s" begin="-9.9s" repeatCount="indefinite" /><animate attributeName="cx" values="302;320;288;302" dur="10.2s" begin="-9.9s" repeatCount="indefinite" /></circle>
+      <circle cx="561" cy="-12" r="2.5" fill="#f8fafc" opacity="0.63"><animate attributeName="cy" from="-12" to="860" dur="11.0s" begin="-0.1s" repeatCount="indefinite" /><animate attributeName="cx" values="561;579;547;561" dur="8.2s" begin="-0.1s" repeatCount="indefinite" /></circle>
+      <circle cx="832" cy="-12" r="2.1" fill="#f8fafc" opacity="0.39"><animate attributeName="cy" from="-12" to="860" dur="9.0s" begin="-13.1s" repeatCount="indefinite" /><animate attributeName="cx" values="832;850;818;832" dur="6.8s" begin="-13.1s" repeatCount="indefinite" /></circle>
+      <circle cx="232" cy="-12" r="1.6" fill="#f8fafc" opacity="0.71"><animate attributeName="cy" from="-12" to="860" dur="10.4s" begin="-10.6s" repeatCount="indefinite" /><animate attributeName="cx" values="232;250;218;232" dur="7.8s" begin="-10.6s" repeatCount="indefinite" /></circle>
+      <circle cx="99" cy="-12" r="1.6" fill="#f8fafc" opacity="0.59"><animate attributeName="cy" from="-12" to="860" dur="14.4s" begin="-0.8s" repeatCount="indefinite" /><animate attributeName="cx" values="99;117;85;99" dur="10.8s" begin="-0.8s" repeatCount="indefinite" /></circle>
+      <circle cx="87" cy="-12" r="2.9" fill="#f8fafc" opacity="0.53"><animate attributeName="cy" from="-12" to="860" dur="13.3s" begin="-8.9s" repeatCount="indefinite" /><animate attributeName="cx" values="87;105;73;87" dur="10.0s" begin="-8.9s" repeatCount="indefinite" /></circle>
+      <circle cx="134" cy="-12" r="1.6" fill="#f8fafc" opacity="0.67"><animate attributeName="cy" from="-12" to="860" dur="14.9s" begin="-9.1s" repeatCount="indefinite" /><animate attributeName="cx" values="134;152;120;134" dur="11.2s" begin="-9.1s" repeatCount="indefinite" /></circle>
+      <circle cx="27" cy="-12" r="2.2" fill="#f8fafc" opacity="0.73"><animate attributeName="cy" from="-12" to="860" dur="11.2s" begin="-7.1s" repeatCount="indefinite" /><animate attributeName="cx" values="27;45;13;27" dur="8.4s" begin="-7.1s" repeatCount="indefinite" /></circle>
+      <circle cx="640" cy="-12" r="2.3" fill="#f8fafc" opacity="0.7"><animate attributeName="cy" from="-12" to="860" dur="14.8s" begin="-8.1s" repeatCount="indefinite" /><animate attributeName="cx" values="640;658;626;640" dur="11.1s" begin="-8.1s" repeatCount="indefinite" /></circle>
+      <circle cx="904" cy="-12" r="2.1" fill="#f8fafc" opacity="0.4"><animate attributeName="cy" from="-12" to="860" dur="9.2s" begin="-9.3s" repeatCount="indefinite" /><animate attributeName="cx" values="904;922;890;904" dur="6.9s" begin="-9.3s" repeatCount="indefinite" /></circle>
+      <circle cx="942" cy="-12" r="2.1" fill="#f8fafc" opacity="0.71"><animate attributeName="cy" from="-12" to="860" dur="8.6s" begin="-11.5s" repeatCount="indefinite" /><animate attributeName="cx" values="942;960;928;942" dur="6.4s" begin="-11.5s" repeatCount="indefinite" /></circle>
+      <circle cx="620" cy="-12" r="3.0" fill="#f8fafc" opacity="0.44"><animate attributeName="cy" from="-12" to="860" dur="11.5s" begin="-5.4s" repeatCount="indefinite" /><animate attributeName="cx" values="620;638;606;620" dur="8.6s" begin="-5.4s" repeatCount="indefinite" /></circle>
+      <circle cx="218" cy="-12" r="1.4" fill="#f8fafc" opacity="0.43"><animate attributeName="cy" from="-12" to="860" dur="9.4s" begin="-5.7s" repeatCount="indefinite" /><animate attributeName="cx" values="218;236;204;218" dur="7.1s" begin="-5.7s" repeatCount="indefinite" /></circle>
+      <circle cx="259" cy="-12" r="1.7" fill="#f8fafc" opacity="0.8"><animate attributeName="cy" from="-12" to="860" dur="8.4s" begin="-3.5s" repeatCount="indefinite" /><animate attributeName="cx" values="259;277;245;259" dur="6.3s" begin="-3.5s" repeatCount="indefinite" /></circle>
+      <circle cx="121" cy="-12" r="2.1" fill="#f8fafc" opacity="0.38"><animate attributeName="cy" from="-12" to="860" dur="14.6s" begin="-5.6s" repeatCount="indefinite" /><animate attributeName="cx" values="121;139;107;121" dur="10.9s" begin="-5.6s" repeatCount="indefinite" /></circle>
+      <circle cx="766" cy="-12" r="2.2" fill="#f8fafc" opacity="0.58"><animate attributeName="cy" from="-12" to="860" dur="9.6s" begin="-12.0s" repeatCount="indefinite" /><animate attributeName="cx" values="766;784;752;766" dur="7.2s" begin="-12.0s" repeatCount="indefinite" /></circle>
+      <circle cx="359" cy="-12" r="1.7" fill="#f8fafc" opacity="0.36"><animate attributeName="cy" from="-12" to="860" dur="11.5s" begin="-0.2s" repeatCount="indefinite" /><animate attributeName="cx" values="359;377;345;359" dur="8.6s" begin="-0.2s" repeatCount="indefinite" /></circle>
+      <circle cx="321" cy="-12" r="1.6" fill="#f8fafc" opacity="0.57"><animate attributeName="cy" from="-12" to="860" dur="10.9s" begin="-7.9s" repeatCount="indefinite" /><animate attributeName="cx" values="321;339;307;321" dur="8.2s" begin="-7.9s" repeatCount="indefinite" /></circle>
+      <circle cx="57" cy="-12" r="1.9" fill="#f8fafc" opacity="0.66"><animate attributeName="cy" from="-12" to="860" dur="13.9s" begin="-3.9s" repeatCount="indefinite" /><animate attributeName="cx" values="57;75;43;57" dur="10.4s" begin="-3.9s" repeatCount="indefinite" /></circle>
+    </g>
+  </g>
+</svg>
