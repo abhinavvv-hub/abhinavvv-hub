@@ -1,6 +1,5 @@
 <div align="center">
   <img src="./spider-page.svg" alt="Abhinav Kumar — Christmas Spider-Man GitHub Profile Page" width="100%" />
-
   <br />
 
   <a href="mailto:abhinav.kr.1024@gmail.com">
