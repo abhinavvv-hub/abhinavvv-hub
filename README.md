@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./spider-term.svg" alt="Abhinav's Christmas Spider-Man Hyprland Terminal" width="100%" />
+  <img src="./spider-page.svg" alt="Abhinav Kumar — Christmas Spider-Man GitHub Profile Page" width="100%" />
 
   <br />
 
