@@ -307,4 +307,3 @@ def build_svg():
 
 if __name__ == "__main__":
     build_svg()
-```[cite: 3]
