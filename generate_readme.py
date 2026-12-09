@@ -131,7 +131,7 @@ def build_svg():
     <rect x="36" y="26" width="928" height="44" rx="12" fill="#0f172a" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
     <circle cx="58" cy="48" r="5" fill="#ef4444"/>
     <text x="72" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="0.5">ABHINAV KUMAR</text>
-    <text x="195" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#94a3b8">/ {USERNAME}</text>
+    <text x="195" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#94a3b8">/ {USERNAME} • CGPA 8.83</text>
 
     <!-- Festive Pill Badge -->
     <rect x="635" y="35" width="142" height="26" rx="13" fill="#dc2626" fill-opacity="0.22" stroke="#f87171" stroke-width="1"/>
@@ -140,101 +140,102 @@ def build_svg():
     <text x="946" y="52" text-anchor="end" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" fill="#94a3b8">{updated_str}</text>
 
     <!-- Hero Section -->
-    <text x="36" y="118" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">Building Resilient Systems &amp; Quant Models</text>
-    <text x="36" y="148" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" fill="#cbd5e1">BTech @ BIT Mesra  •  BSc @ IIT Guwahati  •  C++, Python, Java, JS, SQL, LaTeX</text>
-    <text x="36" y="172" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" fill="#94a3b8">Competitive Programming  |  Quantitative Finance  |  abhinav.kr.1024@gmail.com</text>
+    <text x="36" y="118" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">Scientific Computing &amp; Competitive Code</text>
+    <text x="36" y="148" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" fill="#cbd5e1">CSE @ BIT Mesra (Patna)  •  2300+ CP Problems  •  Python, C++, C, Java</text>
+    <text x="36" y="172" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" fill="#94a3b8">PyTorch, NumPy, SciPy, Linux, Git, LaTeX  |  abhinav.kr.1024@gmail.com</text>
 
     <!-- ================= 4 STAT CARDS ROW ================= -->
     <!-- Card 1: Uptime -->
     <rect x="36" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
-    <text x="54" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">SYSTEM UPTIME</text>
+    <text x="54" y="228" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">SYSTEM UPTIME</text>
     <text x="54" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">{uptime}</text>
-    <text x="54" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#38bdf8">Active &amp; shipping</text>
+    <text x="54" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#38bdf8">CGPA 8.83 • Patna, India</text>
 
     <!-- Card 2: Public Repos -->
     <rect x="273" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
-    <text x="291" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
+    <text x="291" y="228" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
     <text x="291" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">{repos}</text>
-    <text x="291" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#4ade80">Systems, ML &amp; research</text>
+    <text x="291" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#4ade80">PINNs, C++23 &amp; wavelets</text>
 
     <!-- Card 3: Followers -->
     <rect x="510" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
-    <text x="528" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">GITHUB FOLLOWERS</text>
+    <text x="528" y="228" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">GITHUB FOLLOWERS</text>
     <text x="528" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">{followers}</text>
-    <text x="528" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#facc15">Community network</text>
+    <text x="528" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#facc15">2300+ CP problems solved</text>
 
     <!-- Card 4: Holiday Mode -->
     <rect x="747" y="200" width="217" height="96" rx="14" fill="url(#cardGrad)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="765" y="228" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="600" fill="#fca5a5" letter-spacing="0.6">HOLIDAY MODE</text>
+    <text x="765" y="228" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#fca5a5" letter-spacing="0.6">HOLIDAY MODE</text>
     <text x="765" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">SANTA SPIDEY</text>
     <text x="765" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#fca5a5">Swinging on patrol</text>
 
     <!-- ================= PROJECTS SHOWCASE SECTION ================= -->
-    <text x="36" y="336" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Featured Work &amp; Research</text>
+    <text x="36" y="336" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Projects, Research &amp; Highlights</text>
 
-    <!-- Project 1: FinMod -->
+    <!-- Project 1: PINN Droplet Combustion -->
     <rect x="36" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <circle cx="58" cy="380" r="5" fill="#38bdf8"/>
-    <text x="72" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">FinMod</text>
-    <text x="54" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Limit Order Book &amp; market</text>
-    <text x="54" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">microstructure simulation engine.</text>
-    <text x="54" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#38bdf8">QUANT FINANCE • LOW LATENCY</text>
+    <text x="72" y="385" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Droplet Combustion PINN</text>
+    <text x="54" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Microgravity combustion PINN with</text>
+    <text x="54" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Fourier features; NASA PSI-68 next.</text>
+    <text x="54" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#38bdf8">PYTORCH • NUMPY • SCIPY</text>
 
-    <!-- Project 2: Route Resilience -->
+    <!-- Project 2: C++23 ML Library -->
     <rect x="351" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <circle cx="373" cy="380" r="5" fill="#4ade80"/>
-    <text x="387" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Route Resilience</text>
-    <text x="369" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Satellite imagery &amp; graph</text>
-    <text x="369" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">criticality analysis for networks.</text>
-    <text x="369" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#4ade80">GEO-SPATIAL • GRAPH ALGOS</text>
+    <text x="387" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">C++23 ML Library</text>
+    <text x="369" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Header-only matrix, LU &amp; blocked</text>
+    <text x="369" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">mul, linear &amp; logistic regression.</text>
+    <text x="369" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#4ade80">C++23 • PYTHON • GIT</text>
 
-    <!-- Project 3: Marine Unified Platform -->
+    <!-- Project 3: Hermite Wavelet Research -->
     <rect x="666" y="354" width="298" height="118" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <circle cx="688" cy="380" r="5" fill="#c084fc"/>
-    <text x="702" y="385" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Marine Unified Platform</text>
-    <text x="684" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Unified data lakehouse architecture</text>
-    <text x="684" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">for multi-source maritime telemetry.</text>
-    <text x="684" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#c084fc">DATA LAKEHOUSE • SYSTEMS</text>
+    <text x="702" y="385" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Wavelet Galerkin Solver</text>
+    <text x="684" y="410" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Hermite cubic splines on Shishkin</text>
+    <text x="684" y="428" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">mesh; submitted to JAMC (2026).</text>
+    <text x="684" y="456" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#c084fc">RESEARCH INTERN • JAMC</text>
 
-    <!-- Project Row 2: Research & Termfolio -->
+    <!-- Row 2 Left: Competitive Programming -->
     <rect x="36" y="488" width="455" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <circle cx="58" cy="514" r="5" fill="#f59e0b"/>
-    <text x="72" y="519" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Research — Hermite Wavelet BVP Solver</text>
-    <text x="54" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Numerical methods &amp; wavelet approximation for boundary value problems.</text>
-    <text x="54" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f59e0b">APPLIED MATH • RESEARCH</text>
+    <text x="72" y="519" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Competitive Programming</text>
+    <text x="54" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">CF Specialist • AtCoder 4 kyu • CodeChef 3★ • LeetCode Guardian</text>
+    <text x="54" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f59e0b">DP • GRAPHS • RANGE QUERIES</text>
 
+    <!-- Row 2 Right: Semi-Finalist Highlights -->
     <rect x="509" y="488" width="455" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <circle cx="531" cy="514" r="5" fill="#f87171"/>
-    <text x="545" y="519" font-family="'Segoe UI', Inter, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Termfolio &amp; Competitive Profiles</text>
-    <text x="527" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">LeetCode (Abhinav1724_) • Codeforces (Abhinav___1024) • CodeChef</text>
-    <text x="527" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f87171">COMPETITIVE PROGRAMMING • OPEN SOURCE</text>
+    <text x="545" y="519" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Contest Semi-Finalist</text>
+    <text x="527" y="544" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#cbd5e1">Meta Hacker Cup '25 (186th) • Google Big Code '26 • Flipkart Grid 8.0</text>
+    <text x="527" y="568" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#f87171">ALGORITHMS • C++ OPTIMIZATION</text>
 
     <!-- ================= SKILL ALLOCATION BARS ================= -->
     <rect x="36" y="602" width="928" height="114" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
-    <text x="56" y="628" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Current Focus Allocation</text>
+    <text x="56" y="628" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Core Stack &amp; Focus</text>
 
-    <!-- Bar 1: Quant Finance (90%) -->
-    <text x="56" y="656" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Quant Finance (90%)</text>
-    <rect x="205" y="646" width="245" height="9" rx="4.5" fill="#1e293b"/>
-    <rect x="205" y="646" width="220" height="9" rx="4.5" fill="#38bdf8"/>
+    <!-- Bar 1: Python & SciPy -->
+    <text x="56" y="656" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#cbd5e1">Python, NumPy, SciPy (90%)</text>
+    <rect x="225" y="646" width="225" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="225" y="646" width="202" height="9" rx="4.5" fill="#38bdf8"/>
 
-    <!-- Bar 2: Competitive Programming (85%) -->
-    <text x="490" y="656" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Comp. Programming (85%)</text>
+    <!-- Bar 2: C++ & Algorithms -->
+    <text x="490" y="656" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#cbd5e1">C++ &amp; Algorithms (90%)</text>
     <rect x="665" y="646" width="275" height="9" rx="4.5" fill="#1e293b"/>
-    <rect x="665" y="646" width="234" height="9" rx="4.5" fill="#c084fc"/>
+    <rect x="665" y="646" width="248" height="9" rx="4.5" fill="#c084fc"/>
 
-    <!-- Bar 3: Software Engineering (75%) -->
-    <text x="56" y="688" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Software Eng. (75%)</text>
-    <rect x="205" y="678" width="245" height="9" rx="4.5" fill="#1e293b"/>
-    <rect x="205" y="678" width="184" height="9" rx="4.5" fill="#4ade80"/>
+    <!-- Bar 3: PyTorch & PINNs -->
+    <text x="56" y="688" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#cbd5e1">PyTorch &amp; PINNs (80%)</text>
+    <rect x="225" y="678" width="225" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="225" y="678" width="180" height="9" rx="4.5" fill="#4ade80"/>
 
-    <!-- Bar 4: Machine Learning (70%) -->
-    <text x="490" y="688" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#cbd5e1">Machine Learning (70%)</text>
+    <!-- Bar 4: Linux, Git & LaTeX -->
+    <text x="490" y="688" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#cbd5e1">Linux, Git &amp; LaTeX (85%)</text>
     <rect x="665" y="678" width="275" height="9" rx="4.5" fill="#1e293b"/>
-    <rect x="665" y="678" width="192" height="9" rx="4.5" fill="#f59e0b"/>
+    <rect x="665" y="678" width="234" height="9" rx="4.5" fill="#f59e0b"/>
 
     <!-- ================= PERIODIC SWINGING CHRISTMAS SPIDER-MAN ================= -->
-    <!-- Swings across from left to right periodically every 10s (pauses offscreen in between) -->
+    <!-- Swings across from left to right periodically every 11s (pauses offscreen in between) -->
     <g>
       <animateTransform
         attributeName="transform"
@@ -306,3 +307,4 @@ def build_svg():
 
 if __name__ == "__main__":
     build_svg()
+```[cite: 3]
