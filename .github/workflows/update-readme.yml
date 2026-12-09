@@ -1,0 +1,34 @@
+name: Update Christmas Spider-Man Terminal
+
+on:
+  schedule:
+    # Runs automatically every 6 hours
+    - cron: '0 */6 * * *'
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate Christmas Spidey Terminal SVG
+        run: python generate_readme.py
+
+      - name: Commit and push updated SVG
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add spider-term.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🎄 Auto-update Spidey Hyprland stats" && git push)
