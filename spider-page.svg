@@ -57,7 +57,7 @@
     <rect x="36" y="26" width="928" height="44" rx="12" fill="#0f172a" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
     <circle cx="58" cy="48" r="5" fill="#ef4444"/>
     <text x="72" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="0.5">ABHINAV KUMAR</text>
-    <text x="195" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#94a3b8">/ abhinavvv-hub • CGPA 8.83</text>
+    <text x="195" y="52" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="12" fill="#94a3b8">/ abhinavvv-hub </text>
 
     <!-- Festive Pill Badge -->
     <rect x="635" y="35" width="142" height="26" rx="13" fill="#dc2626" fill-opacity="0.22" stroke="#f87171" stroke-width="1"/>
