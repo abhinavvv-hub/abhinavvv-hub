@@ -63,7 +63,7 @@
     <rect x="635" y="35" width="142" height="26" rx="13" fill="#dc2626" fill-opacity="0.22" stroke="#f87171" stroke-width="1"/>
     <text x="706" y="52" text-anchor="middle" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#fca5a5" letter-spacing="0.6">7 DAYS TO XMAS</text>
 
-    <text x="946" y="52" text-anchor="end" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" fill="#94a3b8">17 Dec 2026 • 09:41 IST</text>
+    <text x="946" y="52" text-anchor="end" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" fill="#94a3b8">17 Dec 2026 • 17:42 IST</text>
 
     <!-- Hero Section -->
     <text x="36" y="118" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#f8fafc">Scientific Computing &amp; Competitive Code</text>
@@ -80,7 +80,7 @@
     <!-- Card 2: Public Repos -->
     <rect x="273" y="200" width="218" height="96" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
     <text x="291" y="228" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
-    <text x="291" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">12</text>
+    <text x="291" y="262" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">22</text>
     <text x="291" y="283" font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#4ade80">PINNs, C++23 &amp; wavelets</text>
 
     <!-- Card 3: Followers -->
